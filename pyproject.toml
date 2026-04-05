@@ -1,0 +1,19 @@
+[project]
+name = "email-attachment-downloader"
+version = "0.1.0"
+description = "A Simple Email Attachment Downloader That Automatically Checks for dangers and categorizes the files, includes basic renaming."
+authors = [
+    {name = "Renivier",email = "cevaterenn123@gmail.com"}
+]
+license = {text = "MIT License"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "python-dotenv (>=1.2.2,<2.0.0)",
+    "requests (>=2.33.1,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

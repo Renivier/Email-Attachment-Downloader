@@ -1,0 +1,5 @@
+.env
+checkpoint.json
+Mail_Attachments/
+__pycache__/
+*.pyc
